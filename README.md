@@ -64,6 +64,16 @@ headers = {"Authorization": "token ghp_your_token_here"}
 - [npm Health Check](https://github.com/Spinov001/npm-health-check) — Audit npm packages
 - [OpenAlex Research Tools](https://github.com/Spinov001/openalex-research-tools) — Search 250M+ papers
 
+
+## Related Projects
+
+- [Free Security APIs Toolkit](https://github.com/spinov001-art/free-security-apis-toolkit) — VirusTotal, Shodan, WHOIS, HIBP APIs
+- [Awesome Web Scraping 2026](https://github.com/spinov001-art/awesome-web-scraping-2026) — Curated list of scraping tools
+- [Free APIs Collection](https://github.com/spinov001-art/free-apis-you-didnt-know-about) — 200+ free APIs by category
+- [npm Health Check](https://github.com/spinov001-art/npm-health-check) — Audit npm packages
+
+> **Hire me:** [spinov001-art.github.io](https://spinov001-art.github.io) | Spinov001@gmail.com
+
 ## Author
 
 Built by [Aleksej Spinov](https://dev.to/0012303) — exploring every free API. Need a technical writer for your developer blog? Email: Spinov001@gmail.com
